@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Principles for formal theory construction, verification, reproducibility and scholarly records.">
+<meta name="author" content="Setya">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Research practice — Setya">
+<meta property="og:description" content="Principles for formal theory construction, verification, reproducibility and scholarly records.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.setya.org/method.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>Research practice — Setya</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="shell site-header"><a href="./" class="site-name">Setya</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="results.html">Mathematical results</a><a href="papers.html">Manuscripts</a><a href="method.html" aria-current="page">Research practice</a></nav></header>
+<main id="main" class="shell">
+<section class="hero"><p class="eyebrow">Research practice</p><h1>Evidence and verification</h1><p class="intro">The aim is cumulative knowledge: precise statements, inspectable arguments, reproducible computational work, and a clear record of the limits of each claim.</p></section>
+<section class="section split"><div><h2>Constructing a theory</h2></div><div class="prose"><p>Identify the question and the established literature. Specify objects, assumptions and relations. Derive implications, try counterexamples and compare alternative models. Formalize statements where machine checking is useful; evaluate computational predictions separately from mathematical consequences. Empirical adequacy requires appropriate observations and study design.</p><p>For theory construction in psychology, a relevant methodological reference is <a href="https://doi.org/10.1177/1745691620969647">Borsboom et al. (2021), Theory Construction Methodology</a>. FRT's cited manuscript discusses its use and existing mathematical precedents.</p></div></section>
+<section class="section split"><div><h2>Evidence categories</h2></div><div><dl><dt>Definitions and assumptions</dt><dd>Specify a model or premise. A definition is not an empirical discovery.</dd><dt>Mathematical theorems</dt><dd>Deductive conclusions with explicit hypotheses. Machine-checked source strengthens proof inspectability; theorem scope and the trusted environment still matter.</dd><dt>Countermodels and impossibility results</dt><dd>Show that a claim does not follow from the stated premises or that a specified form of recovery is impossible.</dd><dt>Computational evidence</dt><dd>Executable tests, exact finite checks and simulations. Test success alone is not general proof or empirical validation.</dd><dt>Empirical hypotheses and evidence</dt><dd>Claims about the world require appropriate data, ethical methods and validation beyond a formal model.</dd><dt>Scholarly publication status</dt><dd>Working draft, submitted manuscript, accepted paper and published paper are different states. Likewise, author-run verification and external replication must not be conflated.</dd></dl></div></section>
+<section class="section split"><div><h2>Reproducing FRT</h2></div><div class="prose"><p>For the public FRT snapshot cited on this site, the project specifies Lean 4.36.0 and Lake. Its documented baseline commands include:</p><pre><code>lake build
+lake env lean --run tests/Core.lean
+lake env lean --run tests/Dynamics.lean
+lake env lean tests/Audit.lean</code></pre><p>Follow the <a href="https://github.com/dwijayuda/frt/blob/1d9a62018a0b593d133957f8cac8a8437ef10c87/docs/VERIFICATION.md">complete verification guide</a> for the relevant extension checks, Python fixtures and archive reproduction. The project documents an axiom audit permitting specific standard Lean axioms and rejecting unexpected dependencies within its declared scope. Source inspection is not a fresh execution of these commands; this site does not issue an independent verification certificate.</p><p>For pskernel, consult its distinct Lean 4.34.0 compatibility oracle and <a href="https://github.com/dwijayuda/pskernel/blob/3b6ed20da4900970ff20c6a9f3397baa31118cbe/docs/CONFORMANCE.md">conformance record</a>; do not substitute the FRT toolchain for it.</p></div></section>
+<section class="section split"><div><h2>Source snapshots</h2></div><div class="prose"><p>Selected public repository snapshots inspected for this edition (11 December 2026). These references are not release tags or claims that they include every development branch.</p><dl><dt>Formal Relationship Theory</dt><dd><a href="https://github.com/dwijayuda/frt/commit/1d9a62018a0b593d133957f8cac8a8437ef10c87"><code>1d9a62018a0b593d133957f8cac8a8437ef10c87</code></a></dd><dt>ProofScript</dt><dd><a href="https://github.com/dwijayuda/proofscript/commit/c4a4004f7057905230c239290c43593326825363"><code>c4a4004f7057905230c239290c43593326825363</code></a></dd><dt>pskernel</dt><dd><a href="https://github.com/dwijayuda/pskernel/commit/3b6ed20da4900970ff20c6a9f3397baa31118cbe"><code>3b6ed20da4900970ff20c6a9f3397baa31118cbe</code></a></dd></dl><p>Use the version-specific evidence for citations and the live project repositories for ongoing development. Later research and release assurance may require additional evidence not represented in this index.</p></div></section>
+<section class="section split"><div><h2>Corrections and archives</h2></div><div class="prose"><p>Preserve original versions, document errata and distinguish a corrected claim from its historical predecessor. Archive code, manuscripts and machine-readable results alongside the assumptions and toolchains needed to interpret them. Consider persistent identifiers for stable artifacts once approved for release.</p><p>Feedback, independent proof checking and counterexamples are welcome through the relevant project issue tracker. Please identify the exact version and avoid including private or participant data.</p></div></section></main>
+<footer class="shell site-footer"><span>Setya · Mathematics and formal research</span><span><a href="https://github.com/dwijayuda">GitHub</a> · <a href="https://github.com/dwijayuda/dwijayuda.github.io">Site source</a></span></footer>
+</body>
+</html>
