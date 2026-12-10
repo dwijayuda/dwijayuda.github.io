@@ -1,17 +1,21 @@
-# SETYA
+# Setya — research website
 
-Public research and software directory for dwijayuda. The site is plain HTML and CSS, with no build dependencies, analytics, or external asset requests.
+This repository contains the scholarly homepage for Setya at https://www.setya.org/. The GitHub account name is a repository locator, not the displayed personal name.
 
-## Publishing
+## Structure
 
-1. Verify setya.org in GitHub account Settings > Pages. Keep the exact TXT challenge from GitHub in DNS.
-2. In this repository's Settings > Pages select Deploy from a branch, main, / (root). Set custom domain to www.setya.org before adding its DNS record. Enable Enforce HTTPS once available.
-3. In Cloudflare, export existing DNS records before importing new entries. Preserve mail, TXT, NS and unrelated records. Review conflicts at the apex and www. Use DNS-only mode initially.
-4. The FRT subdomain is a separate migration: audit existing Pages routes and base paths, set frt.setya.org in that repository's Pages settings, then create a DNS-only CNAME frt -> dwijayuda.github.io. Verify its deployment and HTTPS. Do not add records for unpublished projects.
-5. Check apex redirect, main site, project links, CSS, mobile layout and HTTPS. Existing FRT path links should be retested when the account custom domain changes. No FRT source or release changes are included here.
+- index.html: research identity and selected programs.
+- research.html: research agenda, FRT and foundations of verified computation.
+- results.html: three source-grounded mathematical statements.
+- papers.html: manuscript bibliography with original credited authorship and status.
+- method.html: research practice, reproduction instructions and source snapshots.
+- style.css: shared accessible, responsive, light/dark academic layout.
+- RESEARCH-SITE-DESIGN.md: editorial rationale and reference websites.
 
-## Local preview
+## Maintenance
 
-Run python -m http.server 8000 from the repository root, and open http://localhost:8000/.
+Keep descriptions and claims traceable to inspected public repository versions. Preserve source author bylines. Do not add unverified degrees, institutional affiliation, publication claims, awards, theorem counts or completion status. Inspect declarations before adding mathematical restatements; distinguish formal checks, author-run evidence and external validation. Use pinned links for scientific evidence and repository links for evolving work. Keep unpublished or private projects out of the public index.
 
-The portfolio describes public repository purposes, not release certifications. See each repository for current status and licensing.
+The site is plain HTML and CSS, with no JavaScript, external font requests or analytics. To preview, run `python -m http.server 8000` from the repository root and open http://localhost:8000/. Check all page links and anchors, desktop/mobile, keyboard focus, contrast and reduced-motion behavior before publication.
+
+Preserve the current CNAME, .nojekyll, Pages settings, and DNS. Publishing this site does not change FRT or other project branches. Review first-person wording and academic claims before merging.
